@@ -52,8 +52,7 @@ export default function Help() {
 
       <h2>Emails you'll get</h2>
       <ul>
-        <li>A short summary each morning when something needs you.</li>
-        <li>An alert when a deadline is less than 2 days away.</li>
+        <li>One short email a week, on Monday morning: what needs you and the deadlines coming up that week.</li>
         <li>Employers contact you directly at your own email and phone, as usual.</li>
       </ul>
 
